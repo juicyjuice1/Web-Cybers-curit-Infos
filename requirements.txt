@@ -1,0 +1,6 @@
+bcrypt
+sqlalchemy
+cryptography
+sqlmodel
+python-multipart
+reflex
